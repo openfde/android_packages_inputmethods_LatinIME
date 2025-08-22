@@ -21,7 +21,7 @@ public final class ProductionFlags {
         // This class is not publicly instantiable.
     }
 
-    public static final boolean IS_HARDWARE_KEYBOARD_SUPPORTED = false;
+    public static final boolean IS_HARDWARE_KEYBOARD_SUPPORTED = true;
 
     /**
      * Include all suggestions from all dictionaries in
